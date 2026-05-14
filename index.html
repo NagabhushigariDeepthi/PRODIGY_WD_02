@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Professional Stopwatch</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Background Shapes -->
+
+  <div class="circle1"></div>
+  <div class="circle2"></div>
+  <div class="half-circle"></div>
+
+  <!-- Stopwatch Container -->
+
+  <div class="container">
+
+    
+
+    <h1>STOPWATCH</h1>
+
+    
+
+    <!-- Time Display -->
+
+    <div class="time-wrapper">
+
+      <div class="time-box">
+        <span id="hours">00</span>
+        <small>Hours</small>
+      </div>
+
+      <div class="separator">:</div>
+
+      <div class="time-box">
+        <span id="minutes">00</span>
+        <small>Minutes</small>
+      </div>
+
+      <div class="separator">:</div>
+
+      <div class="time-box">
+        <span id="seconds">00</span>
+        <small>Seconds</small>
+      </div>
+
+    </div>
+
+ 
+<!-- Buttons -->
+
+<div class="buttons">
+
+  <button class="start" id="startPauseBtn" onclick="toggleStopwatch()">
+    Start
+  </button>
+
+  <button class="lap" onclick="recordLap()">
+    Lap
+  </button>
+  
+  <button class="reset" onclick="resetStopwatch()">
+    Reset
+  </button>
+
+  
+
+</div>
+    
+
+    <!-- Lap Section -->
+
+    <div class="laps" id="laps"></div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
